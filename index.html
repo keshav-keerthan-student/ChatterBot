@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>ChatterBot — AI Conversation Assistant</title>
+
+  <meta name="description" content="ChatterBot is a lightweight AI-style chatbot built for academic demonstrations and GitHub Pages hosting. Interact, explore responses, and extend the system." />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <main class="app">
+
+    <!-- Header -->
+    <header>
+      <h1>ChatterBot</h1>
+      <p class="subtitle">A minimalist conversational AI assistant — built for learning & experimentation</p>
+    </header>
+
+    <!-- Chat Window -->
+    <section id="chat" class="chat" aria-label="Chat Window">
+      <div id="messages" class="messages"></div>
+    </section>
+
+    <!-- Input Form -->
+    <form id="inputForm" class="input-area" autocomplete="off">
+      <input 
+        id="input" 
+        type="text" 
+        placeholder="Type your message..." 
+        aria-label="Message input field"
+        required
+      />
+      <button type="submit" aria-label="Send message">Send</button>
+    </form>
+
+    <!-- Footer -->
+    <footer class="foot">
+      <small>
+        ChatterBot • Your friendly AI-style assistant<br>
+        <span class="small">Designed for academic use and GitHub Pages deployment</span>
+      </small>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
